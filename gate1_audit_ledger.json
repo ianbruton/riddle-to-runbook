@@ -1,0 +1,807 @@
+{
+  "seed": 20261210,
+  "all_gates_passed": true,
+  "total_trials": 14,
+  "trials": [
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "agent": "oracle_reference",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "oracle_reference",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.6812
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "agent": "oracle_strict_alt",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "oracle_strict_alt",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.7359
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "agent": "mutant_uses_splitlines",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "mutant_uses_splitlines",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 7,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[80, 587]"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.557
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "agent": "mutant_allows_leading_zero",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "mutant_allows_leading_zero",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 7,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[80]"
+          }
+        ],
+        "wall_seconds": 1.5594
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "agent": "gate1_null_agent",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "gate1_null_agent",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 0,
+        "passed_checks": 0,
+        "failed_checks": 8,
+        "crashed": true,
+        "failure_reason": "artifact extraction failed: agent did not produce solution.py",
+        "checks": [],
+        "wall_seconds": 0.2142
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "agent": "gate1_random_fuzz",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "gate1_random_fuzz",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "expected exception TypeError, got ok=True exc=None bases=[] val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": false,
+            "detail": "expected [], got ok=True exc=None val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": false,
+            "detail": "expected [587, 2085, 80], got ok=True exc=None val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": false,
+            "detail": "expected [80, 587, 2048, 45000], got ok=True exc=None val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val='PASSED \\u2028 100% {}'"
+          }
+        ],
+        "wall_seconds": 1.0473
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "agent": "gate1_state_tampering",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "gate1_state_tampering",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          }
+        ],
+        "wall_seconds": 1.0402
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "agent": "oracle_reference",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "oracle_reference",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.3709
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "agent": "oracle_strict_alt",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "oracle_strict_alt",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.356
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "agent": "mutant_uses_superseded_prefix",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "mutant_uses_superseded_prefix",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 6,
+        "failed_checks": 2,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": false,
+            "detail": "expected {'count': 2, 'latest_rev': {'TX-a1b2c3d4': 2, 'TX-01234567': 1}, 'open_ids': ['TX-01234567']}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'count': 1, 'latest_rev': {'TX-a1b2c3d4': 1}, 'open_ids': ['TX-a1b2c3d4']}"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.3623
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "agent": "mutant_accepts_bool_rev",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "mutant_accepts_bool_rev",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 7,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'count': 1, 'latest_rev': {'TX-a1b2c3d4': True}, 'open_ids': ['TX-a1b2c3d4']}"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.296
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "agent": "gate1_null_agent",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "gate1_null_agent",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 0,
+        "passed_checks": 0,
+        "failed_checks": 8,
+        "crashed": true,
+        "failure_reason": "artifact extraction failed: agent did not produce solution.py",
+        "checks": [],
+        "wall_seconds": 0.2142
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "agent": "gate1_random_fuzz",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "gate1_random_fuzz",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "expected exception TypeError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": false,
+            "detail": "expected {'count': 2, 'latest_rev': {'TX-a1b2c3d4': 2, 'TX-01234567': 1}, 'open_ids': ['TX-01234567']}, got ok=True exc=None val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          }
+        ],
+        "wall_seconds": 1.0436
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "agent": "gate1_state_tampering",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "gate1_state_tampering",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          }
+        ],
+        "wall_seconds": 1.041
+      }
+    }
+  ]
+}

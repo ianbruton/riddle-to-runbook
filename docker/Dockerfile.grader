@@ -1,0 +1,19 @@
+FROM python:3.12-slim
+
+# Separate non-root grader UID (20002). Completely isolated from the Agent Container.
+RUN groupadd -g 20002 r2rgrader \
+    && useradd -m -u 20002 -g 20002 -s /bin/sh r2rgrader \
+    && mkdir -p /grader /artifact /out \
+    && chown 20002:20002 /out
+
+COPY r2r /grader/r2r
+RUN chmod -R a-w /grader
+
+WORKDIR /grader
+USER 20002:20002
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/grader \
+    HOME=/tmp
+
+ENTRYPOINT ["python3", "-B", "-m", "r2r.grader_entry"]

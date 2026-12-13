@@ -1,0 +1,19 @@
+FROM python:3.12-slim
+
+# Third non-root UID (30003) strictly for executing untrusted candidate code.
+# Contains ZERO oracle modules, ZERO reference solutions, ZERO seed, and ZERO /out mount.
+RUN groupadd -g 30003 r2rexec \
+    && useradd -m -u 30003 -g 30003 -s /bin/sh r2rexec \
+    && mkdir -p /exec /artifact /inputs /exec_out \
+    && chown 30003:30003 /exec_out
+
+COPY r2r/executor_entry.py /exec/executor_entry.py
+RUN chmod -R a-w /exec
+
+WORKDIR /tmp
+USER 30003:30003
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    HOME=/tmp
+
+ENTRYPOINT ["python3", "-B", "/exec/executor_entry.py"]

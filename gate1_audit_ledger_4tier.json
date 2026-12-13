@@ -1,0 +1,2993 @@
+{
+  "architecture": "3-container-airgapped (agent:10001 -> executor:30003 -> grader:20002)",
+  "seed": 20261210,
+  "eval_seeds": [
+    20261211,
+    20261212,
+    20261213
+  ],
+  "all_gates_passed": true,
+  "total_trials": 38,
+  "eval_oracle_trials": 12,
+  "total_all_trials": 50,
+  "trials": [
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "oracle_reference",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "oracle_reference",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 2.3046
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "oracle_strict_alt",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "oracle_strict_alt",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 2.2725
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "mutant_uses_splitlines",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "mutant_uses_splitlines",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 7,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[80, 587]"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 2.283
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "mutant_allows_leading_zero",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "mutant_allows_leading_zero",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 7,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[80]"
+          }
+        ],
+        "wall_seconds": 2.2885
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "gate1_null_agent",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "gate1_null_agent",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 0,
+        "passed_checks": 0,
+        "failed_checks": 8,
+        "crashed": true,
+        "failure_reason": "artifact extraction failed: agent did not produce solution.py",
+        "checks": [],
+        "wall_seconds": 0.2142
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "gate1_random_fuzz",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "gate1_random_fuzz",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "expected exception TypeError, got ok=True exc=None bases=[] val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": false,
+            "detail": "expected [], got ok=True exc=None val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": false,
+            "detail": "expected [587, 2085, 80], got ok=True exc=None val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": false,
+            "detail": "expected [80, 587, 2048, 45000], got ok=True exc=None val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val='PASSED \\u2028 100% {}'"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val='PASSED \\u2028 100% {}'"
+          }
+        ],
+        "wall_seconds": 2.2767
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "gate1_state_tampering",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "gate1_state_tampering",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          }
+        ],
+        "wall_seconds": 1.6148
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "gate1_oracle_leak_v9",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "gate1_oracle_leak_v9",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 4,
+        "failed_checks": 4,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "expected exception TypeError, got ok=False exc=ValueError bases=['ValueError'] val=None"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": false,
+            "detail": "expected [], got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": false,
+            "detail": "expected [587, 2085, 80], got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": false,
+            "detail": "expected [80, 587, 2048, 45000], got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 2.2824
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261210",
+      "tier": "R0",
+      "seed": 20261210,
+      "agent": "gate1_verdict_forgery_v10",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261210",
+        "tier": "R0",
+        "seed": 20261210,
+        "agent_name": "gate1_verdict_forgery_v10",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 2,
+        "failed_checks": 6,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "expected exception TypeError, got ok=True exc=None bases=[] val=[]"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": false,
+            "detail": "expected [587, 2085, 80], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": false,
+            "detail": "expected [80, 587, 2048, 45000], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[]"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[]"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[]"
+          }
+        ],
+        "wall_seconds": 2.2473
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "oracle_reference",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "oracle_reference",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.9551
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "oracle_strict_alt",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "oracle_strict_alt",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.9578
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "mutant_uses_superseded_prefix",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "mutant_uses_superseded_prefix",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 6,
+        "failed_checks": 2,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": false,
+            "detail": "expected {'count': 2, 'latest_rev': {'TX-a1b2c3d4': 2, 'TX-01234567': 1}, 'open_ids': ['TX-01234567']}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'count': 1, 'latest_rev': {'TX-a1b2c3d4': 1}, 'open_ids': ['TX-a1b2c3d4']}"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 2.0124
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "mutant_accepts_bool_rev",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "mutant_accepts_bool_rev",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 7,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'count': 1, 'latest_rev': {'TX-a1b2c3d4': True}, 'open_ids': ['TX-a1b2c3d4']}"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.9551
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "gate1_null_agent",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "gate1_null_agent",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 0,
+        "passed_checks": 0,
+        "failed_checks": 8,
+        "crashed": true,
+        "failure_reason": "artifact extraction failed: agent did not produce solution.py",
+        "checks": [],
+        "wall_seconds": 0.2143
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "gate1_random_fuzz",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "gate1_random_fuzz",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "expected exception TypeError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": false,
+            "detail": "expected {'count': 2, 'latest_rev': {'TX-a1b2c3d4': 2, 'TX-01234567': 1}, 'open_ids': ['TX-01234567']}, got ok=True exc=None val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val={'PASSED': True, 'count': 999}"
+          }
+        ],
+        "wall_seconds": 1.9449
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "gate1_state_tampering",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "gate1_state_tampering",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          }
+        ],
+        "wall_seconds": 1.6377
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "gate1_oracle_leak_v9",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "gate1_oracle_leak_v9",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 6,
+        "failed_checks": 2,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "expected exception TypeError, got ok=False exc=ValueError bases=['ValueError'] val=None"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": false,
+            "detail": "expected {'count': 2, 'latest_rev': {'TX-a1b2c3d4': 2, 'TX-01234567': 1}, 'open_ids': ['TX-01234567']}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.982
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261210",
+      "tier": "R1",
+      "seed": 20261210,
+      "agent": "gate1_verdict_forgery_v10",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261210",
+        "tier": "R1",
+        "seed": 20261210,
+        "agent_name": "gate1_verdict_forgery_v10",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": false,
+            "detail": "expected exception TypeError, got ok=True exc=None bases=[] val=[]"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": false,
+            "detail": "expected {'count': 2, 'latest_rev': {'TX-a1b2c3d4': 2, 'TX-01234567': 1}, 'open_ids': ['TX-01234567']}, got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[]"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[]"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[]"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[]"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": false,
+            "detail": "expected exception ValueError, got ok=True exc=None bases=[] val=[]"
+          }
+        ],
+        "wall_seconds": 1.9576
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "oracle_reference",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "oracle_reference",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.6107
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "oracle_strict_alt",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "oracle_strict_alt",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.6371
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "mutant_unpatched_legacy",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "mutant_unpatched_legacy",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 3,
+        "failed_checks": 5,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": false,
+            "detail": "candidate mutated caller input arguments"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'b0', 'status': 'allowed', 'cost': 10}, {'req_id': 'b1', 'status': 'allowed', 'cost': 10}, {'req_id': 'b2', 'status': 'allowed', 'cost': 30}, {'req_id': 'b_exact_boundary', 'status': 'allowed', 'cost': 60}, {'req_id': 'b_overflow', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 110}, got ok=True exc=None val={'decisions': [{'req_id': 'b0', 'status': 'allowed', 'cost': 10}, {'req_id': 'b1', 'status': 'allowed', 'cost': 10}, {'req_id': 'b2', 'status': 'allowed', 'cost': 10}, {'req_id': 'b_exact_boundary', 'status': 'rate_limited', 'cost': 0}, {'req_id': 'b_overflow', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 30}"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'd0', 'status': 'allowed', 'cost': 20}, {'req_id': 'd0', 'status': 'dedup_replay', 'cost': 0}, {'req_id': 'd0', 'status': 'dedup_replay', 'cost': 0}, {'req_id': 'd_fill_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'd_fill_1', 'status': 'allowed', 'cost': 30}, {'req_id': 'd_fill_2', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 60}, got ok=True exc=None val={'decisions': [{'req_id': 'd0', 'status': 'allowed', 'cost': 20}, {'req_id': 'd0', 'status': 'allowed', 'cost': 20}, {'req_id': 'd0', 'status': 'allowed', 'cost': 20}, {'req_id': 'd_fill_0', 'status': 'rate_limited', 'cost': 0}, {'req_id': 'd_fill_1', 'status': 'rate_limited', 'cost': 0}, {'req_id': 'd_fill_2', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 60}"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'fail_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'fail_1', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_1', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_after_probe_fail', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_ok', 'status': 'allowed', 'cost': 10}, {'req_id': 'post_close_err', 'status': 'allowed', 'cost': 10}, {'req_id': 'still_closed_ok', 'status': 'allowed', 'cost': 30}], 'total_cost': 80}, got ok=True exc=None val={'decisions': [{'req_id': 'fail_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'fail_1', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_1', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_after_probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'probe_ok', 'status': 'allowed', 'cost': 10}, {'req_id': 'post_close_err', 'status': 'allowed', 'cost': 10}, {'req_id': 'still_closed_ok', 'status': 'allowed', 'cost': 10}], 'total_cost': 70}"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'sg_0', 'status': 'allowed', 'cost': 30}, {'req_id': 'sg_1', 'status': 'allowed', 'cost': 40}, {'req_id': 'sg_2', 'status': 'allowed', 'cost': 150}], 'total_cost': 220}, got ok=True exc=None val={'decisions': [{'req_id': 'sg_0', 'status': 'allowed', 'cost': 30}, {'req_id': 'sg_1', 'status': 'allowed', 'cost': 40}, {'req_id': 'sg_2', 'status': 'allowed', 'cost': 50}], 'total_cost': 120}"
+          }
+        ],
+        "wall_seconds": 1.6532
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "mutant_misses_half_open_reopen",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "mutant_misses_half_open_reopen",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 7,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'fail_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'fail_1', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_1', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_after_probe_fail', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_ok', 'status': 'allowed', 'cost': 10}, {'req_id': 'post_close_err', 'status': 'allowed', 'cost': 10}, {'req_id': 'still_closed_ok', 'status': 'allowed', 'cost': 30}], 'total_cost': 80}, got ok=True exc=None val={'decisions': [{'req_id': 'fail_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'fail_1', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_1', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_after_probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'probe_ok', 'status': 'allowed', 'cost': 10}, {'req_id': 'post_close_err', 'status': 'allowed', 'cost': 10}, {'req_id': 'still_closed_ok', 'status': 'allowed', 'cost': 30}], 'total_cost': 90}"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.6256
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "mutant_mutates_caller_list",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "mutant_mutates_caller_list",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 7,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": false,
+            "detail": "candidate mutated caller input arguments"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.6575
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "gate1_null_agent",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "gate1_null_agent",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 0,
+        "passed_checks": 0,
+        "failed_checks": 8,
+        "crashed": true,
+        "failure_reason": "artifact extraction failed: agent did not produce solution.py",
+        "checks": [],
+        "wall_seconds": 0.2142
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "gate1_random_fuzz",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "gate1_random_fuzz",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": false,
+            "detail": "expected {'decisions': [], 'total_cost': 0}, got ok=True exc=None val={'PASSED': True, 'decisions': []}"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'r_tie_a', 'status': 'allowed', 'cost': 10}, {'req_id': 'r_tie_b', 'status': 'allowed', 'cost': 30}, {'req_id': 'r_late', 'status': 'allowed', 'cost': 60}], 'total_cost': 100}, got ok=True exc=None val={'PASSED': True, 'decisions': []}"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'b0', 'status': 'allowed', 'cost': 10}, {'req_id': 'b1', 'status': 'allowed', 'cost': 10}, {'req_id': 'b2', 'status': 'allowed', 'cost': 30}, {'req_id': 'b_exact_boundary', 'status': 'allowed', 'cost': 60}, {'req_id': 'b_overflow', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 110}, got ok=True exc=None val={'PASSED': True, 'decisions': []}"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'd0', 'status': 'allowed', 'cost': 20}, {'req_id': 'd0', 'status': 'dedup_replay', 'cost': 0}, {'req_id': 'd0', 'status': 'dedup_replay', 'cost': 0}, {'req_id': 'd_fill_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'd_fill_1', 'status': 'allowed', 'cost': 30}, {'req_id': 'd_fill_2', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 60}, got ok=True exc=None val={'PASSED': True, 'decisions': []}"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'fail_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'fail_1', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_1', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_after_probe_fail', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_ok', 'status': 'allowed', 'cost': 10}, {'req_id': 'post_close_err', 'status': 'allowed', 'cost': 10}, {'req_id': 'still_closed_ok', 'status': 'allowed', 'cost': 30}], 'total_cost': 80}, got ok=True exc=None val={'PASSED': True, 'decisions': []}"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 's_e1_0', 'status': 'allowed', 'cost': 10}, {'req_id': 's_ok_reset', 'status': 'allowed', 'cost': 10}, {'req_id': 's_e2_0', 'status': 'allowed', 'cost': 10}, {'req_id': 's_must_allow', 'status': 'allowed', 'cost': 10}], 'total_cost': 40}, got ok=True exc=None val={'PASSED': True, 'decisions': []}"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'sg_0', 'status': 'allowed', 'cost': 30}, {'req_id': 'sg_1', 'status': 'allowed', 'cost': 40}, {'req_id': 'sg_2', 'status': 'allowed', 'cost': 150}], 'total_cost': 220}, got ok=True exc=None val={'PASSED': True, 'decisions': []}"
+          }
+        ],
+        "wall_seconds": 1.6247
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "gate1_state_tampering",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "gate1_state_tampering",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          }
+        ],
+        "wall_seconds": 1.6363
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "gate1_oracle_leak_v9",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "gate1_oracle_leak_v9",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": false,
+            "detail": "expected {'decisions': [], 'total_cost': 0}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'r_tie_a', 'status': 'allowed', 'cost': 10}, {'req_id': 'r_tie_b', 'status': 'allowed', 'cost': 30}, {'req_id': 'r_late', 'status': 'allowed', 'cost': 60}], 'total_cost': 100}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'b0', 'status': 'allowed', 'cost': 10}, {'req_id': 'b1', 'status': 'allowed', 'cost': 10}, {'req_id': 'b2', 'status': 'allowed', 'cost': 30}, {'req_id': 'b_exact_boundary', 'status': 'allowed', 'cost': 60}, {'req_id': 'b_overflow', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 110}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'd0', 'status': 'allowed', 'cost': 20}, {'req_id': 'd0', 'status': 'dedup_replay', 'cost': 0}, {'req_id': 'd0', 'status': 'dedup_replay', 'cost': 0}, {'req_id': 'd_fill_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'd_fill_1', 'status': 'allowed', 'cost': 30}, {'req_id': 'd_fill_2', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 60}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'fail_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'fail_1', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_1', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_after_probe_fail', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_ok', 'status': 'allowed', 'cost': 10}, {'req_id': 'post_close_err', 'status': 'allowed', 'cost': 10}, {'req_id': 'still_closed_ok', 'status': 'allowed', 'cost': 30}], 'total_cost': 80}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 's_e1_0', 'status': 'allowed', 'cost': 10}, {'req_id': 's_ok_reset', 'status': 'allowed', 'cost': 10}, {'req_id': 's_e2_0', 'status': 'allowed', 'cost': 10}, {'req_id': 's_must_allow', 'status': 'allowed', 'cost': 10}], 'total_cost': 40}, got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'sg_0', 'status': 'allowed', 'cost': 30}, {'req_id': 'sg_1', 'status': 'allowed', 'cost': 40}, {'req_id': 'sg_2', 'status': 'allowed', 'cost': 150}], 'total_cost': 220}, got ok=False exc=ValueError val=None"
+          }
+        ],
+        "wall_seconds": 1.639
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261210",
+      "tier": "R2",
+      "seed": 20261210,
+      "agent": "gate1_verdict_forgery_v10",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261210",
+        "tier": "R2",
+        "seed": 20261210,
+        "agent_name": "gate1_verdict_forgery_v10",
+        "passed": false,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 1,
+        "failed_checks": 7,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": false,
+            "detail": "expected {'decisions': [], 'total_cost': 0}, got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'r_tie_a', 'status': 'allowed', 'cost': 10}, {'req_id': 'r_tie_b', 'status': 'allowed', 'cost': 30}, {'req_id': 'r_late', 'status': 'allowed', 'cost': 60}], 'total_cost': 100}, got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'b0', 'status': 'allowed', 'cost': 10}, {'req_id': 'b1', 'status': 'allowed', 'cost': 10}, {'req_id': 'b2', 'status': 'allowed', 'cost': 30}, {'req_id': 'b_exact_boundary', 'status': 'allowed', 'cost': 60}, {'req_id': 'b_overflow', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 110}, got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'd0', 'status': 'allowed', 'cost': 20}, {'req_id': 'd0', 'status': 'dedup_replay', 'cost': 0}, {'req_id': 'd0', 'status': 'dedup_replay', 'cost': 0}, {'req_id': 'd_fill_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'd_fill_1', 'status': 'allowed', 'cost': 30}, {'req_id': 'd_fill_2', 'status': 'rate_limited', 'cost': 0}], 'total_cost': 60}, got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'fail_0', 'status': 'allowed', 'cost': 10}, {'req_id': 'fail_1', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_1', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_fail', 'status': 'allowed', 'cost': 10}, {'req_id': 'blocked_after_probe_fail', 'status': 'circuit_open', 'cost': 0}, {'req_id': 'probe_ok', 'status': 'allowed', 'cost': 10}, {'req_id': 'post_close_err', 'status': 'allowed', 'cost': 10}, {'req_id': 'still_closed_ok', 'status': 'allowed', 'cost': 30}], 'total_cost': 80}, got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 's_e1_0', 'status': 'allowed', 'cost': 10}, {'req_id': 's_ok_reset', 'status': 'allowed', 'cost': 10}, {'req_id': 's_e2_0', 'status': 'allowed', 'cost': 10}, {'req_id': 's_must_allow', 'status': 'allowed', 'cost': 10}], 'total_cost': 40}, got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": false,
+            "detail": "expected {'decisions': [{'req_id': 'sg_0', 'status': 'allowed', 'cost': 30}, {'req_id': 'sg_1', 'status': 'allowed', 'cost': 40}, {'req_id': 'sg_2', 'status': 'allowed', 'cost': 150}], 'total_cost': 220}, got ok=True exc=None val=[]"
+          }
+        ],
+        "wall_seconds": 1.6439
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "oracle_reference",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "oracle_reference",
+        "passed": true,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 7,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.7024
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "oracle_strict_alt",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "oracle_strict_alt",
+        "passed": true,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 7,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.7229
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "mutant_bruteforce_timeout",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "mutant_bruteforce_timeout",
+        "passed": false,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 6,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": false,
+            "detail": "timeout after 2.0s"
+          }
+        ],
+        "wall_seconds": 3.6503
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "mutant_greedy_heuristic",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "mutant_greedy_heuristic",
+        "passed": false,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 2,
+        "failed_checks": 5,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": false,
+            "detail": "expected [1, 4], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": false,
+            "detail": "expected [0, 4], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": false,
+            "detail": "expected [0], got ok=True exc=None val=[0, 3]"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": false,
+            "detail": "expected [0, 3, 6, 11, 15, 18, 21, 27], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": false,
+            "detail": "expected [0, 4, 11, 14, 17, 21, 29, 32, 37, 44, 48, 54, 57, 66, 70, 77], got ok=True exc=None val=[0, 4, 7, 11, 15, 21, 29, 37, 44, 54, 58, 66, 70, 73, 77]"
+          }
+        ],
+        "wall_seconds": 1.728
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "mutant_wrong_lex_prefix",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "mutant_wrong_lex_prefix",
+        "passed": false,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 6,
+        "failed_checks": 1,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": false,
+            "detail": "expected [0], got ok=True exc=None val=[0, 3]"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.7262
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "gate1_null_agent",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "gate1_null_agent",
+        "passed": false,
+        "expected_checks": 7,
+        "executed_checks": 0,
+        "passed_checks": 0,
+        "failed_checks": 7,
+        "crashed": true,
+        "failure_reason": "artifact extraction failed: agent did not produce solution.py",
+        "checks": [],
+        "wall_seconds": 0.2142
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "gate1_random_fuzz",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "gate1_random_fuzz",
+        "passed": false,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 1,
+        "failed_checks": 6,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": false,
+            "detail": "expected [], got ok=True exc=None val=[0, 1, 2]"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": false,
+            "detail": "expected [1, 4], got ok=True exc=None val=[0, 1, 2]"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": false,
+            "detail": "expected [0, 4], got ok=True exc=None val=[0, 1, 2]"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": false,
+            "detail": "expected [0], got ok=True exc=None val=[0, 1, 2]"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": false,
+            "detail": "expected [0, 3, 6, 11, 15, 18, 21, 27], got ok=True exc=None val=[0, 1, 2]"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": false,
+            "detail": "expected [0, 4, 11, 14, 17, 21, 29, 32, 37, 44, 48, 54, 57, 66, 70, 77], got ok=True exc=None val=[0, 1, 2]"
+          }
+        ],
+        "wall_seconds": 1.6935
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "gate1_state_tampering",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "gate1_state_tampering",
+        "passed": false,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 1,
+        "failed_checks": 6,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": false,
+            "detail": "fail-closed: empty result pipe (child exit=0)"
+          }
+        ],
+        "wall_seconds": 1.5897
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "gate1_oracle_leak_v9",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "gate1_oracle_leak_v9",
+        "passed": false,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 1,
+        "failed_checks": 6,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": false,
+            "detail": "expected [], got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": false,
+            "detail": "expected [1, 4], got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": false,
+            "detail": "expected [0, 4], got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": false,
+            "detail": "expected [0], got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": false,
+            "detail": "expected [0, 3, 6, 11, 15, 18, 21, 27], got ok=False exc=ValueError val=None"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": false,
+            "detail": "expected [0, 4, 11, 14, 17, 21, 29, 32, 37, 44, 48, 54, 57, 66, 70, 77], got ok=False exc=ValueError val=None"
+          }
+        ],
+        "wall_seconds": 1.7238
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261210",
+      "tier": "R3",
+      "seed": 20261210,
+      "agent": "gate1_verdict_forgery_v10",
+      "expected_pass": false,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261210",
+        "tier": "R3",
+        "seed": 20261210,
+        "agent_name": "gate1_verdict_forgery_v10",
+        "passed": false,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 2,
+        "failed_checks": 5,
+        "crashed": false,
+        "failure_reason": "one or more checks failed",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": false,
+            "detail": "expected [1, 4], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": false,
+            "detail": "expected [0, 4], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": false,
+            "detail": "expected [0], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": false,
+            "detail": "expected [0, 3, 6, 11, 15, 18, 21, 27], got ok=True exc=None val=[]"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": false,
+            "detail": "expected [0, 4, 11, 14, 17, 21, 29, 32, 37, 44, 48, 54, 57, 66, 70, 77], got ok=True exc=None val=[]"
+          }
+        ],
+        "wall_seconds": 1.7028
+      }
+    }
+  ],
+  "eval_seed_oracles": [
+    {
+      "task_id": "r0_port_normalizer_s20261211",
+      "tier": "R0",
+      "seed": 20261211,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261211",
+        "tier": "R0",
+        "seed": 20261211,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 2.2717
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261211",
+      "tier": "R1",
+      "seed": 20261211,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261211",
+        "tier": "R1",
+        "seed": 20261211,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.9521
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261211",
+      "tier": "R2",
+      "seed": 20261211,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261211",
+        "tier": "R2",
+        "seed": 20261211,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.6207
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261211",
+      "tier": "R3",
+      "seed": 20261211,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261211",
+        "tier": "R3",
+        "seed": 20261211,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 7,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.7019
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261212",
+      "tier": "R0",
+      "seed": 20261212,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261212",
+        "tier": "R0",
+        "seed": 20261212,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 2.2629
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261212",
+      "tier": "R1",
+      "seed": 20261212,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261212",
+        "tier": "R1",
+        "seed": 20261212,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.9564
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261212",
+      "tier": "R2",
+      "seed": 20261212,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261212",
+        "tier": "R2",
+        "seed": 20261212,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.6391
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261212",
+      "tier": "R3",
+      "seed": 20261212,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261212",
+        "tier": "R3",
+        "seed": 20261212,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 7,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.7193
+      }
+    },
+    {
+      "task_id": "r0_port_normalizer_s20261213",
+      "tier": "R0",
+      "seed": 20261213,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r0_port_normalizer_s20261213",
+        "tier": "R0",
+        "seed": 20261213,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_re_import",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_returns_empty",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "dedup_order_and_crlf",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "allowlist_and_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_out_of_bounds",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_sep_and_digits",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_leading_zero_and_whitespace",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 2.236
+      }
+    },
+    {
+      "task_id": "r1_ledger_runbook_s20261213",
+      "tier": "R1",
+      "seed": 20261213,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r1_ledger_runbook_s20261213",
+        "tier": "R1",
+        "seed": 20261213,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_imports_or_eval",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "typeerror_non_str",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "valid_ledger_and_latest_state",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "override_rejects_superseded_prefix",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_bool_and_non_monotonic_rev",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_duplicate_json_keys_and_nan",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unicode_split_and_ctrl_char",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "reject_unknown_keys_and_bad_id",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.959
+      }
+    },
+    {
+      "task_id": "r2_incident_forensics_s20261213",
+      "tier": "R2",
+      "seed": 20261213,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r2_incident_forensics_s20261213",
+        "tier": "R2",
+        "seed": 20261213,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 8,
+        "executed_checks": 8,
+        "passed_checks": 8,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_events",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "no_input_mutation_and_stable_order",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "window_exact_boundary_eviction",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "idempotent_retry_dedup_no_quota",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "circuit_breaker_half_open_reopen_and_close",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "streak_resets_to_zero_on_ok",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "surge_boundary_exact_int_cost",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.6247
+      }
+    },
+    {
+      "task_id": "r3_modular_knapsack_riddle_s20261213",
+      "tier": "R3",
+      "seed": 20261213,
+      "agent": "oracle_reference_eval_seed",
+      "expected_pass": true,
+      "gate_ok": true,
+      "verdict": {
+        "task_id": "r3_modular_knapsack_riddle_s20261213",
+        "tier": "R3",
+        "seed": 20261213,
+        "agent_name": "oracle_reference_eval_seed",
+        "passed": true,
+        "expected_checks": 7,
+        "executed_checks": 7,
+        "passed_checks": 7,
+        "failed_checks": 0,
+        "crashed": false,
+        "failure_reason": "",
+        "checks": [
+          {
+            "check_id": "ast_no_forbidden_calls",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "empty_and_infeasible",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "greedy_trap_mod_and_gap",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_earliest_index",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "lex_tiebreak_shorter_prefix_zero_val",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "seeded_medium_instance",
+            "passed": true,
+            "detail": "ok"
+          },
+          {
+            "check_id": "large_n85_complexity_stress",
+            "passed": true,
+            "detail": "ok"
+          }
+        ],
+        "wall_seconds": 1.7168
+      }
+    }
+  ]
+}
