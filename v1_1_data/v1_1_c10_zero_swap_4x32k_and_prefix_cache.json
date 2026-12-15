@@ -1,0 +1,95 @@
+{
+  "study": "Paper #3 v1.1 C10: Live 4x32K Bonsai VRAM, Test-Gated Zero-Swap Pilot, and T1.1 Prefix Cache",
+  "timestamp_utc": "2026-12-14T06:20:52.301527+00:00",
+  "vram_4x32k_131k_q8_mtp3_mib": 14187,
+  "t11_fixed_chunk_prefix_cache": {
+    "shifting_uncached": {
+      "total_prompt_tokens": 74255,
+      "total_cached_tokens": 0,
+      "uncached_prefill_tokens": 74255,
+      "kv_reuse_pct": 0.0,
+      "total_wall_s": 55.77
+    },
+    "immutable_fixed_cached": {
+      "total_prompt_tokens": 76220,
+      "total_cached_tokens": 64087,
+      "uncached_prefill_tokens": 12133,
+      "kv_reuse_pct": 84.08,
+      "total_wall_s": 12.21
+    }
+  },
+  "l10_zero_swap_escalation_ladder": {
+    "total_wall_s": 68.49,
+    "tier0_off_passed": 5,
+    "final_passed": 6,
+    "total": 6,
+    "rows": [
+      {
+        "task_id": "r0_port_normalizer",
+        "seed": 20261211,
+        "tier0_off_passed": true,
+        "tier0_tokens": 421,
+        "tier0_wall_s": 6.964,
+        "escalated_to_tier1_on32k": false,
+        "final_passed": true,
+        "tier1_tokens": 0,
+        "tier1_wall_s": 0.0
+      },
+      {
+        "task_id": "r0_port_normalizer",
+        "seed": 20261212,
+        "tier0_off_passed": true,
+        "tier0_tokens": 507,
+        "tier0_wall_s": 8.787,
+        "escalated_to_tier1_on32k": false,
+        "final_passed": true,
+        "tier1_tokens": 0,
+        "tier1_wall_s": 0.0
+      },
+      {
+        "task_id": "r1_ledger_runbook",
+        "seed": 20261211,
+        "tier0_off_passed": true,
+        "tier0_tokens": 1520,
+        "tier0_wall_s": 22.004,
+        "escalated_to_tier1_on32k": false,
+        "final_passed": true,
+        "tier1_tokens": 0,
+        "tier1_wall_s": 0.0
+      },
+      {
+        "task_id": "r1_ledger_runbook",
+        "seed": 20261212,
+        "tier0_off_passed": false,
+        "tier0_tokens": 1338,
+        "tier0_wall_s": 20.22,
+        "escalated_to_tier1_on32k": true,
+        "final_passed": true,
+        "tier1_tokens": 7670,
+        "tier1_wall_s": 44.335
+      },
+      {
+        "task_id": "r2_incident_forensics",
+        "seed": 20261211,
+        "tier0_off_passed": true,
+        "tier0_tokens": 797,
+        "tier0_wall_s": 11.246,
+        "escalated_to_tier1_on32k": false,
+        "final_passed": true,
+        "tier1_tokens": 0,
+        "tier1_wall_s": 0.0
+      },
+      {
+        "task_id": "r2_incident_forensics",
+        "seed": 20261212,
+        "tier0_off_passed": true,
+        "tier0_tokens": 837,
+        "tier0_wall_s": 10.299,
+        "escalated_to_tier1_on32k": false,
+        "final_passed": true,
+        "tier1_tokens": 0,
+        "tier1_wall_s": 0.0
+      }
+    ]
+  }
+}

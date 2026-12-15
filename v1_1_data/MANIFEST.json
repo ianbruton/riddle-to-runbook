@@ -1,0 +1,43 @@
+{
+  "version": "1.1",
+  "archived_3container_trials": 852,
+  "unarchived_3container_pilot_trials": 7,
+  "files": [
+    {
+      "name": "gate1_audit_ledger_4tier.json",
+      "bytes": 97622
+    },
+    {
+      "name": "v1_0_results_competency_matrix_on.json",
+      "bytes": 208845
+    },
+    {
+      "name": "v1_0_results_competency_matrix_off.json",
+      "bytes": 230602
+    },
+    {
+      "name": "v1_0_results_thinking_32k_recovery.json",
+      "bytes": 16670
+    },
+    {
+      "name": "v1_1_c9_3container_baseline_archive.json",
+      "bytes": 1102563
+    },
+    {
+      "name": "v1_1_c4a_3container_unclamped_controls.json",
+      "bytes": 1231568
+    },
+    {
+      "name": "v1_1_c4b_3container_crossfamily.json",
+      "bytes": 645005
+    },
+    {
+      "name": "v1_1_c10_zero_swap_4x32k_and_prefix_cache.json",
+      "bytes": 2657
+    },
+    {
+      "name": "v1_1_new_models_vram_smoke.json",
+      "bytes": 1708
+    }
+  ]
+}

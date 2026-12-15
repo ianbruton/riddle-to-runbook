@@ -1,0 +1,74 @@
+{
+  "timestamp_utc": "2026-12-13T02:19:33.952342+00:00",
+  "checks": {
+    "gemma4_1slot_64k": {
+      "vram_mib": 18365,
+      "probes": {
+        "off": {
+          "ok": true,
+          "content_preview": "42",
+          "has_reasoning": false,
+          "finish_reason": "stop",
+          "completion_tokens": 3,
+          "wall_s": 0.17
+        },
+        "on": {
+          "ok": true,
+          "content_preview": "323",
+          "has_reasoning": true,
+          "finish_reason": "stop",
+          "completion_tokens": 238,
+          "wall_s": 1.86
+        }
+      }
+    },
+    "gemma4_4slot_64k": {
+      "vram_mib": 18795,
+      "probes": {
+        "off": {
+          "ok": true,
+          "content_preview": "OK.",
+          "has_reasoning": false,
+          "finish_reason": "stop",
+          "completion_tokens": 3,
+          "wall_s": 0.12
+        }
+      }
+    },
+    "gptoss_1slot_64k": {
+      "vram_mib": 12923,
+      "probes": {
+        "low": {
+          "ok": true,
+          "content_preview": "42",
+          "has_reasoning": true,
+          "finish_reason": "stop",
+          "completion_tokens": 16,
+          "wall_s": 0.26
+        },
+        "high": {
+          "ok": true,
+          "content_preview": "323",
+          "has_reasoning": true,
+          "finish_reason": "stop",
+          "completion_tokens": 89,
+          "wall_s": 0.53
+        }
+      }
+    },
+    "gptoss_4slot_64k": {
+      "vram_mib": 12905,
+      "probes": {
+        "low": {
+          "ok": true,
+          "content_preview": "OK",
+          "has_reasoning": true,
+          "finish_reason": "stop",
+          "completion_tokens": 22,
+          "wall_s": 0.23
+        }
+      }
+    }
+  },
+  "all_ok": true
+}
